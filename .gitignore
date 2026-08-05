@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Local archive — old site, masters, retired pages, scratch drafts.
+# Never deploys. Safe to move off this machine whenever you want.
+_archive/
+
+# Claude / editor local config
+.claude/
+.vscode/
+
+# Full-size image originals — commit the -web.jpg version instead.
+# (These are what bloated the repo to 500MB in the first place.)
+album art/*.png
+album art/*.PNG
+album art/*.heic
+album art/*.HEIC
+album art/*.tif
+album art/*.tiff
+album art/*.psd
+
+# ...but these specific ones are still used by the live site:
+!album art/http---gather.fandalism.com-651628--AC03B827-2A4D-460E-90F815ECE284DCEA--1613074532366--FinneasV8.1.png.jpeg
+
+# Notes to self, not part of the site
+PUSH.txt
