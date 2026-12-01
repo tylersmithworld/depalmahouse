@@ -118,22 +118,26 @@
 
     /* Social glyphs — sit inline after the shop links, same weight */
     .header .ig-link,
+    .header .sp-link,
     .header .yt-link {
       align-self: center;
       display: flex;
       color: #999;
     }
 
-    .header .ig-link {
+    .header .ig-link,
+    .header .sp-link {
       margin-left: -0.75rem;
     }
 
     .header .ig-link:hover,
+    .header .sp-link:hover,
     .header .yt-link:hover {
       color: #ccc;
     }
 
     .header .ig-link svg,
+    .header .sp-link svg,
     .header .yt-link svg {
       width: 14px;
       height: 14px;
@@ -365,6 +369,14 @@
           <rect x="2" y="2" width="20" height="20" rx="5.5"/>
           <circle cx="12" cy="12" r="4.2"/>
           <circle cx="17.6" cy="6.4" r="1.15" fill="currentColor" stroke="none"/>
+        </svg>
+      </a>
+      <a class="sp-link" href="https://open.spotify.com/playlist/0PTB5ofzE1dj29H1CR8EvS" target="_blank" rel="noopener" aria-label="Spotify playlist">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/>
+          <path d="M7 9.3c3.4-1 7.1-.7 10 .9"/>
+          <path d="M7.6 12.6c2.8-.8 5.7-.5 8.1.8"/>
+          <path d="M8.2 15.7c2.2-.6 4.3-.4 6.2.6"/>
         </svg>
       </a>
     </header>
