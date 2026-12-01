@@ -23,7 +23,7 @@
 
     .container {
       /* column is capped by window height so first artwork + caption fit on load (square art: width ≈ height) */
-      max-width: min(1050px, calc(100vh - 150px));
+      max-width: min(890px, calc((100vh - 150px) * 0.85));
       margin: 0 auto;
       padding: 2rem 2rem;
     }
@@ -114,6 +114,30 @@
     .header h1 a:hover,
     .header .shop-link:hover {
       color: #ccc;
+    }
+
+    /* Social glyphs — sit inline after the shop links, same weight */
+    .header .ig-link,
+    .header .yt-link {
+      align-self: center;
+      display: flex;
+      color: #999;
+    }
+
+    .header .ig-link {
+      margin-left: -0.75rem;
+    }
+
+    .header .ig-link:hover,
+    .header .yt-link:hover {
+      color: #ccc;
+    }
+
+    .header .ig-link svg,
+    .header .yt-link svg {
+      width: 14px;
+      height: 14px;
+      display: block;
     }
 
     /* Year sections */
@@ -330,6 +354,19 @@
       <h1><a href="/">depalma.house</a></h1>
       <a class="shop-link" href="https://www.etsy.com/shop/DepalmaCables" target="_blank" rel="noopener">Cable Shop</a>
       <a class="shop-link" href="https://elasticstage.com/depalmahouse" target="_blank" rel="noopener">Vinyl Shop</a>
+      <a class="yt-link" href="https://www.youtube.com/@depalmahouse" target="_blank" rel="noopener" aria-label="YouTube">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="4.5" width="20" height="15" rx="4.5"/>
+          <path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor" stroke="none"/>
+        </svg>
+      </a>
+      <a class="ig-link" href="https://www.instagram.com/depalmahouse/" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="5.5"/>
+          <circle cx="12" cy="12" r="4.2"/>
+          <circle cx="17.6" cy="6.4" r="1.15" fill="currentColor" stroke="none"/>
+        </svg>
+      </a>
     </header>
 
     <main id="catalog"></main>
@@ -387,17 +424,6 @@
         link: "https://www.youtube.com/watch?v=KLYZY5jnV3k"
       },
       // 2025
-      {
-        id: "braxton-reimagined",
-        title: "Braxton Cook \"Come Through and Chill\"",
-        artist: "Grammy's Reimagined",
-        type: "prod by Depalma House",
-        display: "video",
-        year: 2025,
-        date: "2025-10-28",
-        youtube: "95EKxlcf1mI",
-        link: "https://www.youtube.com/watch?v=95EKxlcf1mI"
-      },
       {
         id: "smino-nirvana",
         title: "Maybe In Nirvana (Short Film)",
